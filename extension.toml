@@ -1,6 +1,6 @@
 id = "ayu-adjusted-theme"
 name = "Ayu Adjusted"
-version = "0.1.0"
+version = "1.0.0"
 schema_version = 1
 authors = ["Ari Markowitz"]
 description = "A port of VS Code's version of the ayu theme."
